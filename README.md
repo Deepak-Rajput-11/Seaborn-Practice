@@ -16,9 +16,18 @@ A practical journey of learning Seaborn for statistical data visualization in Py
 - Using `style` to distinguish categories through marker shapes.
 - Understanding statistical data visualization.
 
-## Learning Outcome
+### Day 2 — Histograms and Distributions
 
-Learned how to create statistical scatter plots using Seaborn and visualize relationships between numerical variables while distinguishing categories using colours and marker styles.
+**File:** `day02_histograms_and_distributions.py`
+
+- Understanding data distributions and histograms.
+- Creating histograms using `sns.histplot()`.
+- Controlling intervals using `bins`.
+- Adding density curves using `kde`.
+- Understanding `stat`: count, frequency, density and probability.
+- Comparing categories using `hue`.
+- Displaying distributions using `multiple`: layer, dodge, stack and fill.
+- Changing histogram appearance using `element`: bars, step and poly.
 
 ## Status
 
