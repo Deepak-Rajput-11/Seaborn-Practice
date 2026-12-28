@@ -29,6 +29,20 @@ A practical journey of learning Seaborn for statistical data visualization in Py
 - Displaying distributions using `multiple`: layer, dodge, stack and fill.
 - Changing histogram appearance using `element`: bars, step and poly.
 
+### Day 3 — Bar Plots and Count Plots
+
+**File:** `day03_bar_plots_and_count_plots.py`
+
+- Creating bar plots using `sns.barplot()`.
+- Understanding the default mean estimator and using `estimator=sum`.
+- Understanding error bars: confidence intervals and standard deviation.
+- Comparing categories using `hue`.
+- Customizing category order using `order`.
+- Changing plot colours using `palette`.
+- Creating count plots using `sns.countplot()`.
+- Controlling category order using `hue_order`.
+- Displaying counts and percentages using `stat`.
+
 ## Status
 
 Currently learning Seaborn.
