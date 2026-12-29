@@ -21,17 +21,7 @@
 
 # tips = sns.load_dataset("tips")
 
-# sns.barplot(data=tips, x="day", y="tip", order=["Thur", "Fri", "Sat", "Sun"])
-
-# plt.show()
-
-
-# import seaborn as sns
-# import matplotlib.pyplot as plt
-
-# tips = sns.load_dataset("tips")
-
-# sns.barplot(data=tips, x="day", y="tip", palette="Set2")
+# sns.barplot(data=tips, x="day", y="tip", palette="Set2", order=["Thur", "Fri", "Sat", "Sun"])
 
 # plt.show()
 
