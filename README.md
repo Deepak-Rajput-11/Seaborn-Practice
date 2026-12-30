@@ -58,6 +58,18 @@ A practical journey of learning Seaborn for statistical data visualization in Py
 - Controlling violin width using `density_norm`.
 - Adjusting violin smoothness using `bw_adjust` and `cut`.
 
+### Day 5 — Heatmaps and Correlation
+
+**File:** `day05_heatmaps_and_correlation.py`
+
+- Understanding correlation between numerical variables.
+- Calculating correlation using Pandas `corr()`.
+- Understanding positive, negative and zero correlation.
+- Visualizing correlation matrices using `sns.heatmap()`.
+- Displaying values using `annot` and `fmt`.
+- Customizing heatmaps using `cmap`, `vmin`, `vmax` and `center`.
+- Customizing cell borders and colour bars.
+
 ## Status
 
 Currently learning Seaborn.
