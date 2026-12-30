@@ -43,6 +43,21 @@ A practical journey of learning Seaborn for statistical data visualization in Py
 - Controlling category order using `hue_order`.
 - Displaying counts and percentages using `stat`.
 
+### Day 4 — Box Plots and Violin Plots
+
+**File:** `day04_box_plots_and_violin_plots.py`
+
+- Creating box plots using `sns.boxplot()`.
+- Understanding median, quartiles, whiskers and outliers.
+- Customizing box plots using `hue`, `order`, `palette` and `width`.
+- Controlling outlier visibility using `showfliers`.
+- Creating violin plots using `sns.violinplot()`.
+- Understanding data distribution and concentration.
+- Exploring `inner`: box, quart, point, stick and None.
+- Comparing categories using `hue` and `split`.
+- Controlling violin width using `density_norm`.
+- Adjusting violin smoothness using `bw_adjust` and `cut`.
+
 ## Status
 
 Currently learning Seaborn.
