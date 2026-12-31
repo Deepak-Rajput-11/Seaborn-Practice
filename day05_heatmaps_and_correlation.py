@@ -21,3 +21,12 @@ sns.heatmap(
 )
 
 plt.show()
+
+# corr() calculates the correlation between numerical columns.
+# heatmap() visualizes numerical data using colours.
+# annot=True displays values inside heatmap cells.
+# fmt controls the numerical format displayed in cells.
+# cmap controls the colour scheme.
+# vmin and vmax set the minimum and maximum colour-scale values.
+# center sets the middle value of the colour scale.
+# linewidths and linecolor customize cell borders.
