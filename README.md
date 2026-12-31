@@ -70,6 +70,18 @@ A practical journey of learning Seaborn for statistical data visualization in Py
 - Customizing heatmaps using `cmap`, `vmin`, `vmax` and `center`.
 - Customizing cell borders and colour bars.
 
+### Day 6 — Pairplot and Jointplot
+
+**File:** `day06_pairplot_and_jointplot.py`
+
+- Creating pairplots using `sns.pairplot()`.
+- Comparing multiple numerical variables in one grid.
+- Understanding diagonal distributions and scatterplots.
+- Customizing pairplots using `hue`, `vars`, `palette`, and `corner`.
+- Creating jointplots using `sns.jointplot()`.
+- Exploring jointplot types: scatter, reg, hist, kde, and hex.
+- Understanding regression lines and data concentration.
+
 ## Status
 
 Currently learning Seaborn.
