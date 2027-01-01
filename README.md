@@ -82,6 +82,25 @@ A practical journey of learning Seaborn for statistical data visualization in Py
 - Exploring jointplot types: scatter, reg, hist, kde, and hex.
 - Understanding regression lines and data concentration.
 
+### Day 7 — Final Practice and Review
+
+**File:** `day07_final_practice.py`
+
+- Practising scatter plots using `sns.scatterplot()`.
+- Practising histograms using `sns.histplot()`.
+- Practising bar plots using `sns.barplot()`.
+- Revising box plots using `sns.boxplot()`.
+- Practising correlation heatmaps using `sns.heatmap()`.
+- Revising pairplots using `sns.pairplot()`.
+- Practising jointplots using `sns.jointplot()`.
+- Reviewing important Seaborn concepts and parameters.
+
 ## Status
 
-Currently learning Seaborn.
+Completed — 7-Day Seaborn Learning Sprint.
+
+## Learning Outcome
+
+- Learned to create and customize common statistical visualizations using Seaborn.
+- Practised exploring distributions, comparing categories, and examining relationships between numerical variables.
+- Gained practical experience using Seaborn with Pandas and Matplotlib for data visualization.
